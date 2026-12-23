@@ -1,5 +1,5 @@
 const { default: test } = require('ava')
-const nock = require('nock')
+const { default: nock } = require('nock')
 const { resolve } = require('path')
 
 const PULL_REQUEST_MOCK = require('./pull-request.json')
